@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Positioning Playground</title>
+    <link rel="stylesheet" href="positioning.css">
+</head>
+<body>
+    <header class="fixed-header">
+        <div class="logo">LOGO</div>
+        <nav>Menu | About | Contact</nav>
+    </header>
+
+    <div class="container">
+        <aside class="sticky-sidebar">
+            <h3>Sidebar</h3>
+            <p>Menu 1</p>
+            <p>Menu 2</p>
+            <p>Menu 3</p>
+        </aside>
+
+        <main class="content">
+            <h2>Sản phẩm nổi bật</h2>
+            <div class="card">
+                <span class="badge">HOT</span>
+                <img src="https://via.placeholder.com/150" alt="Product">
+                <h3>Sản phẩm A</h3>
+                <p>Mô tả ngắn về sản phẩm A...</p>
+            </div>
+            
+            <p style="height: 1000px; margin-top: 20px; background: #eee; padding: 20px;">
+                Scroll xuống để xem Sidebar bị "dính" lại và Header cố định trên cùng...
+            </p>
+        </main>
+    </div>
+
+    <button class="scroll-top">↑</button>
+</body>
+</html>
